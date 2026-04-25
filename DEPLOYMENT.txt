@@ -1,0 +1,33 @@
+Aford Architects Website Deployment Package
+
+Files included:
+- index.html
+- portfolio.html
+- services.html
+- contact.html
+- styles.css
+- script.js
+- assets/images/*
+- netlify.toml
+- vercel.json
+
+Quick deploy options:
+
+Netlify:
+1. Open Netlify and create a new site from a manual deploy.
+2. Upload the ZIP contents or drag the whole folder.
+3. The homepage will resolve to index.html.
+
+Vercel:
+1. Create a new project and upload this folder.
+2. Deploy as a static site.
+
+Local file links:
+- index.html opens the homepage
+- portfolio.html opens the portfolio page
+- services.html opens the services page
+- contact.html opens the contact page
+
+Notes:
+- The contact form is currently frontend-only and does not send submissions yet.
+- Replace or extend project text, phone, email, and social links before public launch if needed.
